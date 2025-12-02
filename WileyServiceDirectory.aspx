@@ -90,7 +90,7 @@
             <div class="info-box">
                 <h3>Developer Information</h3>
                 <p><strong>Provider:</strong> Wiley Phillips</p>
-                <p><strong>Assignment:</strong> Assignment 5 - Individual Components</p>
+                <p><strong>Assignment:</strong> Assignment 6 - Individual Components</p>
                 <p><strong>Status:</strong> Integrated into Member Page</p>
             </div>
 
@@ -120,8 +120,8 @@
                             Error message on failure.
                         </td>
                         <td>
-                            <strong>LoginControl:</strong> Handles user authentication.<br />
-                            <em>Resources: WebUserControl1.ascx</em>
+                            <strong>Login System:</strong> Handles user authentication and session management.<br />
+                            <em>Resources: Login.aspx, Login.aspx.cs</em>
                         </td>
                         <td><a href="Member.aspx" class="tryit-link">Test</a></td>
                     </tr>
